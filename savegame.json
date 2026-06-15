@@ -1,0 +1,17 @@
+{
+  "highest_stage": 2,
+  "total_score": 1780,
+  "upgrades": {
+    "recoil": 1,
+    "scavenger": 0,
+    "vitality": 0,
+    "armor": 0,
+    "elemental": 0
+  },
+  "upgrade_points": 0,
+  "completed": false,
+  "settings": {
+    "music": true,
+    "sfx": false
+  }
+}
